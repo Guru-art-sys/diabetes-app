@@ -1,5 +1,5 @@
 // アプリを更新したら、この番号を変える（build.mjs は自動で変える）
-const CACHE = 'diabetes-app-vbc0cfa8f0aff';
+const CACHE = 'diabetes-app-vdb9d649d82ec';
 const FILES = ['./', 'icon-180.png', 'icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
